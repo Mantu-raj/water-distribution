@@ -7,22 +7,15 @@ export default {
     theme: {
         extend: {
             colors: {
-                primary: '#0ea5e9',
-                secondary: '#64748b',
-                background: '#f0f9ff',
-                ocean: {
-                    50: '#f0f9ff',
-                    100: '#e0f2fe',
-                    200: '#bae6fd',
-                    300: '#7dd3fc',
-                    400: '#38bdf8',
-                    500: '#0ea5e9',
-                    600: '#0284c7',
-                    700: '#0369a1',
-                    800: '#075985',
-                    900: '#0c4a6e',
-                },
-                surface: '#ffffff',
+                background: 'hsl(var(--background))',
+                foreground: 'hsl(var(--foreground))',
+                muted: 'hsl(var(--muted))',
+                'muted-foreground': 'hsl(var(--muted-foreground))',
+                border: 'hsl(var(--border))',
+                input: 'hsl(var(--input))',
+                accent: 'hsl(var(--accent))',
+                'accent-foreground': 'hsl(var(--accent-foreground))',
+                secondary: 'hsl(var(--secondary))',
             },
             fontFamily: {
                 sans: ['Inter', 'sans-serif'],

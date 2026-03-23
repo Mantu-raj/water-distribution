@@ -1,20 +1,25 @@
 import React from 'react';
-import DashboardLayout from './components/layout/DashboardLayout';
-import FilterSection from './components/dashboard/FilterSection';
-import KPIGrid from './components/dashboard/KPIGrid';
-import ChartsSection from './components/dashboard/ChartsSection';
-import MapSection from './components/dashboard/MapSection';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import About from './components/About';
+import Experience from './components/Experience';
+import Projects from './components/Projects';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
 
 function App() {
   return (
-    <DashboardLayout>
-      <div className="space-y-3">
-        <FilterSection />
-        <KPIGrid />
-        <ChartsSection />
-        <MapSection />
-      </div>
-    </DashboardLayout>
+    <div className="min-h-screen bg-background text-foreground">
+      <Header />
+      <main>
+        <Hero />
+        <About />
+        <Experience />
+        <Projects />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
   );
 }
 
